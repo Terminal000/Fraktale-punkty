@@ -1,0 +1,257 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800;900&display=swap");
+body {
+  background: #555;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.container .naglowek {
+  padding: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 26px;
+  color: #000c05;
+  letter-spacing: 1px;
+  font-weight: 800;
+  padding-bottom: 25px;
+}
+.container .naglowek p {
+  padding: 0;
+  margin: 0;
+}
+.container .prop {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: #007932;
+  width: 1000px;
+  min-height: 50px;
+  height: -moz-max-content;
+  height: max-content;
+  border-radius: 5px;
+  box-shadow: 0 0 10px 2px black;
+  padding: 20px;
+  position: relative;
+}
+.container .prop .warning {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 350px;
+  height: 100px;
+}
+.container .prop .warning .pWar {
+  color: rgb(122, 0, 0);
+  font-family: Arial, Helvetica, sans-serif;
+}
+.container .prop .ilIter {
+  width: 100px;
+  background-color: rgb(190, 255, 86);
+}
+.container .prop .pIter {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  padding-bottom: 10px;
+  margin: 0;
+}
+.container .prop .row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  width: -moz-max-content;
+  width: max-content;
+}
+.container .prop .row .propRow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.container .prop .row .propRow .btnOkProp {
+  padding: 15px;
+  cursor: pointer;
+  font-weight: 500;
+  background-color: #69f8a4;
+  border-radius: 5px;
+  filter: drop-shadow(0px 0px 5px);
+  border: 1px solid black;
+  margin-top: 20px;
+  transition: 0.3s background-color;
+  border-radius: 10px;
+}
+.container .prop .row .propRow .btnOkProp:hover {
+  background-color: #0ba121;
+}
+.container .prop .row .propRow .btnOkProp:active {
+  box-shadow: inset 0px 0px 2px 2px black;
+}
+.container .prop .row .propRow .tytulProp {
+  font-size: 20px;
+  padding-bottom: 10px;
+  margin: 0;
+  margin-top: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.container .prop .row .propRow .boxProp {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  margin-inline: 20px;
+}
+.container .prop .row .propRow .boxProp .pProp {
+  font-style: italic;
+  width: 20px;
+}
+.container .prop .row .propRow .boxProp .proppr {
+  margin-inline: 20px;
+  width: 40px;
+}
+.container .prop .row .funRow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 15px;
+}
+.container .prop .row .funRow .pFun {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: calc(100% - 85px);
+  margin-left: 60px;
+  margin-right: 40px;
+}
+.container .prop .row .funRow .pFun p {
+  font-size: 20px;
+  margin-block: 0;
+  padding-block: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 600;
+}
+.container .prop .row .funRow .pFun p:nth-child(3) {
+  margin-right: 20px;
+}
+.container .prop .row .funRow .funButOk {
+  padding: 15px;
+  cursor: pointer;
+  font-weight: 500;
+  background-color: #69f8a4;
+  border-radius: 5px;
+  filter: drop-shadow(0px 0px 5px);
+  border: 1px solid black;
+  margin-top: 20px;
+  transition: 0.3s background-color;
+  border-radius: 10px;
+}
+.container .prop .row .funRow .funButOk:hover {
+  background-color: #0ba121;
+}
+.container .prop .row .funRow .funButOk:active {
+  box-shadow: inset 0px 0px 2px 2px black;
+}
+.container .prop .row .funRow .boxFun {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+}
+.container .prop .row .funRow .boxFun .pProp {
+  font-style: italic;
+  width: 20px;
+}
+.container .prop .row .funRow .boxFun .czynnik {
+  margin-inline: 20px;
+  margin-top: 20px;
+}
+.container .prop .row .funRow .boxFun .czynnik:nth-child(4) {
+  margin-right: 50px;
+}
+.container .prop .nagl {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  padding-bottom: 10px;
+  margin: 0;
+}
+.container .prop .ilprop {
+  margin-block: 25px;
+  background-color: rgb(190, 255, 86);
+  -webkit-appearance: textfield;
+     -moz-appearance: textfield;
+          appearance: textfield;
+}
+.container .prop input {
+  margin-block: 10px;
+  width: 50px;
+  font-size: 15px;
+  text-align: center;
+  filter: drop-shadow(0px 0px 5px);
+  -webkit-appearance: textfield;
+     -moz-appearance: textfield;
+          appearance: textfield;
+}
+.container .prop .okProp {
+  padding: 15px;
+  cursor: pointer;
+  font-weight: 500;
+  background-color: #69f8a4;
+  border-radius: 5px;
+  filter: drop-shadow(0px 0px 5px);
+  border: 1px solid black;
+  margin-top: 20px;
+  transition: 0.3s background-color;
+  border-radius: 10px;
+}
+.container .prop .okProp:hover {
+  background-color: #0ba121;
+}
+.container .prop .okProp:active {
+  box-shadow: inset 0px 0px 2px 2px black;
+}
+.container .wzory {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-bottom: 20px;
+  line-height: 1.5;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.container .wzory .czynnik {
+  background-color: #cfcc00;
+  font-size: 20px;
+  margin: 5px;
+  width: 50px;
+}
+
+#pobierz,
+.butDown {
+  -webkit-appearance: none;
+     -moz-appearance: none;
+          appearance: none;
+  border: 1px solid black;
+  padding: 15px;
+  width: 100px;
+  border-radius: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  background-color: #69f8a4;
+  filter: drop-shadow(0px 0px 2px);
+  transition: 0.3s background-color;
+  margin-right: 10px;
+}
+#pobierz:hover:enabled,
+.butDown:hover:enabled {
+  background-color: #0ba121;
+}
+#pobierz:active:enabled,
+.butDown:active:enabled {
+  box-shadow: inset 0px 0px 2px 2px black;
+}/*# sourceMappingURL=style.css.map */

@@ -1,0 +1,277 @@
+@use 'variab' as *;
+
+body {
+  background: #555;
+}
+
+.container {
+  @include setFlex();
+  flex-direction: column;
+
+  & .naglowek {
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 26px;
+    color: #000c05;
+    letter-spacing: 1px;
+    font-weight: 800;
+    padding-bottom: 25px;
+
+    & p {
+      padding: 0;
+      margin: 0;
+    }
+  }
+
+  & .prop {
+    @include setFlex();
+    flex-direction: column;
+    background-color: #007932;
+    width: 1000px;
+    min-height: 50px;
+    height: max-content;
+    border-radius: 5px;
+    box-shadow: 0 0 10px 2px black;
+    padding: 20px;
+    position: relative;
+
+    & .warning{
+      position: absolute;
+    //  border: 2px solid red;
+      top: 0;
+      right: 0;
+      width: 350px;
+      height: 100px;
+
+      & .pWar{
+        color: rgb(122, 0, 0);
+        font-family: Arial, Helvetica, sans-serif;
+      }
+    }
+
+    & .ilIter{
+      width: 100px;
+      background-color: rgb(190, 255, 86);
+    }
+
+    & .pIter{
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 20px;
+      padding-bottom: 10px;
+      margin: 0;
+      
+    }
+
+    & .row {
+      @include setFlex();
+      flex-direction: row;
+      width: max-content;
+      // border: 2px solid #cfcc00;
+
+      & .propRow {
+        @include setFlex();
+        flex-direction: column;
+        // border: 2px solid #cfcc00;
+
+        & .btnOkProp {
+          padding: 15px;
+          cursor: pointer;
+          font-weight: 500;
+          background-color: #69f8a4;
+          border-radius: 5px;
+          filter: drop-shadow(0px 0px 5px);
+          border: 1px solid black;
+          margin-top: 20px;
+          transition:  0.3s background-color;
+          border-radius: 10px;
+
+          &:hover{
+            background-color: #0ba121;
+          }
+
+          &:active{
+            box-shadow: inset 0px 0px 2px 2px black;
+          }
+        }
+
+
+
+        & .tytulProp {
+          font-size: 20px;
+          padding-bottom: 10px;
+          margin: 0;
+          margin-top: 20px;
+          font-family: Arial, Helvetica, sans-serif;
+        }
+
+        & .boxProp {
+          @include setFlex();
+          flex-direction: row;
+          margin-inline: 20px;
+          // align-self: flex-end;
+
+          & .pProp {
+            font-style: italic;
+            width: 20px;
+          }
+
+          & .proppr {
+            margin-inline: 20px;
+            width: 40px;
+          }
+        }
+      }
+
+      & .funRow {
+        @include setFlex();
+        flex-direction: column;
+        margin-top: 15px;
+
+        & .pFun{
+          @include setFlex($jc: space-between);
+          width: calc(100% - 85px);
+          margin-left: 60px;
+          margin-right: 40px;
+
+          & p{
+              font-size: 20px;
+              margin-block: 0;
+              padding-block: 0;
+              font-family: Arial, Helvetica, sans-serif;
+              font-weight: 600;
+
+
+            &:nth-child(3){
+              margin-right: 20px;
+            }
+          }
+        }
+
+        & .funButOk {
+          padding: 15px;
+          cursor: pointer;
+          font-weight: 500;
+          background-color: #69f8a4;
+          border-radius: 5px;
+          filter: drop-shadow(0px 0px 5px);
+          border: 1px solid black;
+          margin-top: 20px;
+          transition:  0.3s background-color;
+          border-radius: 10px;
+
+          &:hover{
+            background-color: #0ba121;
+          }
+
+          &:active{
+            box-shadow: inset 0px 0px 2px 2px black;
+          }
+        }
+
+        & .boxFun {
+          @include setFlex();
+          flex-direction: row;
+
+          & .pProp {
+            font-style: italic;
+            width: 20px;
+          }
+
+          & .czynnik {
+            //margin: 0;
+            margin-inline: 20px;
+            margin-top: 20px;
+
+            &:nth-child(4) {
+              margin-right: 50px;
+            }
+          }
+        }
+      }
+    }
+
+    & .nagl {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 20px;
+      padding-bottom: 10px;
+      margin: 0;
+    }
+
+    & .ilprop {
+      margin-block: 25px;
+      background-color: rgb(190, 255, 86);
+      appearance: textfield;
+    }
+
+    & input {
+      margin-block: 10px;
+      width: 50px;
+      font-size: 15px;
+      text-align: center;
+      filter: drop-shadow(0px 0px 5px);
+      appearance: textfield;
+    }
+
+    & .okProp {
+      padding: 15px;
+          cursor: pointer;
+          font-weight: 500;
+          background-color: #69f8a4;
+          border-radius: 5px;
+          filter: drop-shadow(0px 0px 5px);
+          border: 1px solid black;
+          margin-top: 20px;
+          transition:  0.3s background-color;
+          border-radius: 10px;
+
+          &:hover{
+            background-color: #0ba121;
+          }
+
+          &:active{
+            box-shadow: inset 0px 0px 2px 2px black;
+          }
+
+    }
+  }
+
+  & .wzory {
+    @include setFlex();
+    flex-direction: column;
+    margin-bottom: 20px;
+    line-height: 1.5;
+    font-family: Arial, Helvetica, sans-serif;
+
+    & .czynnik {
+      background-color: #cfcc00;
+      font-size: 20px;
+      margin: 5px;
+      width: 50px;
+    }
+  }
+}
+
+#pobierz,
+.butDown {
+  appearance: none;
+  border: 1px solid black;
+  padding: 15px;
+  width: 100px;
+  border-radius: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  background-color: #69f8a4;
+  filter: drop-shadow(0px 0px 2px);
+  transition: 0.3s background-color;
+  margin-right: 10px;
+
+  &:hover:enabled {
+    background-color: #0ba121;
+  }
+
+  &:active:enabled  {
+    box-shadow: inset 0px 0px 2px 2px black;
+  }
+}
